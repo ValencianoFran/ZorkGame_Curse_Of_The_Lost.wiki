@@ -38,8 +38,11 @@ The north area will be filled with palm trees and in one of them will be the mon
 ##NPCs: 
 
 -Merchant. 
+
 -Sir. 
+
 -Monkey. 
+
 -Sharks.  
 
 #Special features: 
