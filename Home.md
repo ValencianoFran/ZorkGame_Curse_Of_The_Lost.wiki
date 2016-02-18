@@ -18,6 +18,10 @@ Near the shore will be a wood table with which he can travel from island to isla
 
 The north area will be filled with palm trees and in one of them will be the monkey of the sir. If the player tries to kill the monkey, he will throw coconuts at the player, pulling down life to kill it. To get the monkey to follow us to the owner, the player must use a guitar that will be given from the sir from the east side, to play a song and grab his attention. If the player gives the monkey the rotten banana, when it comes to his owner, the Monkey will die and the player will have to fight the sir.     
 
+#MAP
+
+![](https://i.gyazo.com/e4f8ca831af9deec06ede3f136d41775.jpg)
+
 
 #ITEMS & NPCs  
 
