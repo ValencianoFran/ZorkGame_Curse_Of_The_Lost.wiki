@@ -27,27 +27,26 @@ The north area will be filled with palm trees and in one of them will be the mon
 
 ##ITEMS: 
 
--Wood table: allows to move in the map. 
+-Boat: allows to move in the sea. Is on the Shore, the place where you spawn.
 
--Guitar: allows to attract the monkey. 
+-Guitar: allows to attract the monkey.
 
--Pearl: the purpose for which the trader will trade the harpoon. 
+-Pearl: the purpose for which the trader will trade the harpoon.
 
--Harpoon: it allows kill sharks. 
+-Harpoon: it allows kill sharks.
 
--Oyster: contains pearls and is under the sea, you can pick it with the diving goggles. 
+-Oyster: contains pearls and is under the sea, you can pick it with the diving goggles equipped.
 
--Goggles: allows access to the secret beach area. 
+-Goggles: allows access to the secret beach area, there are on the house.
 
--Knife: you can use it to open the oyster or to fight with the sir. 
+-Knife: is on the chest.
 
--Rotten banana: player can give it to the monkey. 
+-Rotten banana: player can give it to the monkey.
 
--Chest: contains pearl. 
+-Chest: contains knife.
 
--Box: contains diving goggles. 
+-Box: contains diving goggles. Is on the house.
 
--Sofa: if the player sits above, will found the knife between the cushions.  
 
 ##NPCs: 
 
